@@ -1,3 +1,3 @@
 # Wallet Horoscopes for Next Week
 
-Mercury enters your wallet: sudden gas fees, a mystery airdrop, and a dip the moment you finally buy the top.
+Mercury enters your wallet: expect sudden gas fees, a mysterious airdrop, and a dip right after you finally buy the top.
